@@ -1,3 +1,9 @@
+"""
+Project settings and path configurations.
+
+This module defines the directory structure and environment file paths
+used across the orderflux-ai project to ensure consistent file access.
+"""
 from pathlib import Path
 
 ROOT_DIR: Path = Path(__file__).parent.parent
